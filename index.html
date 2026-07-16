@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alif & Adeeba - Our Love Story</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">💕 Alif & Adeeba 💕</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#memories">Memories</a></li>
+                <li><a href="#countdown">Next Visit</a></li>
+                <li><a href="#messages">Love Notes</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-names">
+                <h1>Alif</h1>
+                <span class="heart-separator">💕</span>
+                <h1>Adeeba</h1>
+            </div>
+            <p class="locations">🇫🇷 Paris, France ↔️ Islamabad, Pakistan 🇵🇰</p>
+            <p class="tagline">"Distance is just a test of how strong our love is"</p>
+            <div class="hearts-animation">
+                <span class="heart">💕</span>
+                <span class="heart">💕</span>
+                <span class="heart">💕</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section id="story" class="story">
+        <div class="container">
+            <h2>Our Love Story</h2>
+            <div class="story-grid">
+                <div class="story-card">
+                    <div class="story-icon">❤️</div>
+                    <h3>How We Met</h3>
+                    <p id="meetStory">Online on Instagram</p>
+                    <button onclick="editStory('meet')" class="edit-btn">✏️ Edit</button>
+                </div>
+                <div class="story-card">
+                    <div class="story-icon">✨</div>
+                    <h3>Why We Love Each Other</h3>
+                    <p id="whyStory">I love her because of her personality, her kindness and the way she understands me</p>
+                    <button onclick="editStory('why')" class="edit-btn">✏️ Edit</button>
+                </div>
+                <div class="story-card">
+                    <div class="story-icon">🌟</div>
+                    <h3>Our Promise</h3>
+                    <p id="promiseStory">We will stay together until our last breath</p>
+                    <button onclick="editStory('promise')" class="edit-btn">✏️ Edit</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline">
+        <div class="container">
+            <h2>Our Timeline</h2>
+            <div class="timeline-content">
+                <div class="timeline-item">
+                    <div class="timeline-marker">💕</div>
+                    <div class="timeline-text">
+                        <h3>First Video Call</h3>
+                        <p id="event1">September 9 - Our first beautiful connection</p>
+                        <button onclick="editEvent(1)" class="edit-btn">✏️ Edit</button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">✨</div>
+                    <div class="timeline-text">
+                        <h3>Long Distance Begins</h3>
+                        <p id="event2">September 17 - When the distance started but love grew stronger</p>
+                        <button onclick="editEvent(2)" class="edit-btn">✏️ Edit</button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">🌟</div>
+                    <div class="timeline-text">
+                        <h3>Most Memorable Moment</h3>
+                        <p id="event3">Spending the whole day with her - unforgettable</p>
+                        <button onclick="editEvent(3)" class="edit-btn">✏️ Edit</button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">💎</div>
+                    <div class="timeline-text">
+                        <h3>Our Future Dreams</h3>
+                        <p id="event4">To make her happy, a small house and car with a beautiful cute daughter with her</p>
+                        <button onclick="editEvent(4)" class="edit-btn">✏️ Edit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Memories Section -->
+    <section id="memories" class="memories">
+        <div class="container">
+            <h2>Our Beautiful Memories</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <div class="placeholder">📸</div>
+                    <p>Add your photo</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder">📸</div>
+                    <p>Add your photo</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder">📸</div>
+                    <p>Add your photo</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder">📸</div>
+                    <p>Add your photo</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder">📸</div>
+                    <p>Add your photo</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder">📸</div>
+                    <p>Add your photo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section id="countdown" class="countdown">
+        <div class="container">
+            <h2>⏰ Days Until We Meet Again ⏰</h2>
+            <p class="countdown-subtitle">December 15, 2026 - Our beautiful reunion in Paris 🇫🇷</p>
+            <div class="countdown-timer">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">0</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">0</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">0</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">0</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+            <p id="meetDateDisplay" class="date-display">⏰ December 15, 2026 ⏰</p>
+        </div>
+    </section>
+
+    <!-- Fun Facts Section -->
+    <section id="facts" class="fun-facts">
+        <div class="container">
+            <h2>Fun Facts About Us</h2>
+            <div class="facts-grid">
+                <div class="fact-card">
+                    <div class="fact-number">🇫🇷</div>
+                    <h3>Alif's Home</h3>
+                    <p>Paris, France</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">🇵🇰</div>
+                    <h3>Adeeba's Home</h3>
+                    <p>Islamabad, Pakistan</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">✈️</div>
+                    <h3>Distance</h3>
+                    <p>~5,100 km</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">⏱️</div>
+                    <h3>Time Difference</h3>
+                    <p>3 hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Messages Section -->
+    <section id="messages" class="messages">
+        <div class="container">
+            <h2>💌 Our Love Notes 💌</h2>
+            <div class="messages-container">
+                <div class="message-box">
+                    <h3>Write a Love Message</h3>
+                    <textarea id="messageInput" placeholder="Write something sweet for each other...💕" rows="5"></textarea>
+                    <button onclick="addMessage()" class="btn-send">Send Love 💕</button>
+                </div>
+                <div class="messages-list" id="messagesList">
+                    <!-- Messages will appear here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reasons We Love Each Other -->
+    <section id="reasons" class="reasons">
+        <div class="container">
+            <h2>99 Reasons Why We Love Each Other</h2>
+            <div class="reasons-input">
+                <input type="text" id="reasonInput" placeholder="Add a reason...">
+                <button onclick="addReason()" class="btn-add">Add ❤️</button>
+            </div>
+            <div class="reasons-list" id="reasonsList">
+                <!-- Reasons will appear here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>💕 Made with love for Alif & Adeeba 💕</p>
+        <p>"The heart wants what it wants, and distance is just a temporary obstacle."</p>
+        <p>Paris ❤️ Islamabad</p>
+    </footer>
+
+    <!-- Edit Modal -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle">Edit</h2>
+            <textarea id="editInput" rows="6"></textarea>
+            <button onclick="saveEdit()" class="btn-save">Save 💕</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
