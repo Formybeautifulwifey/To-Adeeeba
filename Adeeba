@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Beautiful Wife ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ff9ecb,#ffd6e8,#fff5fa);
+overflow-x:hidden;
+color:white;
+text-align:center;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+}
+
+h1{
+font-family:"Great Vibes",cursive;
+font-size:70px;
+margin-top:20px;
+}
+
+.subtitle{
+font-size:20px;
+margin-bottom:40px;
+}
+
+.card{
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:30px;
+margin:30px auto;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+img{
+width:220px;
+height:220px;
+object-fit:cover;
+border-radius:50%;
+border:6px solid white;
+margin-bottom:20px;
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:50px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#ff4f8b;
+font-weight:bold;
+transition:.3s;
+margin-top:20px;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.hidden{
+display:none;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+#counter{
+font-size:28px;
+font-weight:bold;
+margin-top:15px;
+}
+
+footer{
+margin:50px 0;
+font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="hearts"></canvas>
+
+<div class="container">
+
+<h1>For Adeeba ❤️</h1>
+
+<p class="subtitle">
+A little corner of the internet made with love by Alif.
+</p>
+
+<div class="card">
+
+<!-- Replace this image -->
+<img src="https://images.unsplash.com/photo-1516589091380-5d8e87df6999?w=600" alt="Love">
+
+<h2>You Mean Everything To Me ❤️</h2>
+
+<p style="margin-top:20px;line-height:1.9;">
+Distance has never changed what I feel for you.
+Every morning I wake up thankful that Allah brought you into my life.
+
+You make my darkest days brighter,
+my happiest moments even happier,
+and my future something I can't wait to live.
+
+No matter how many miles separate us,
+my heart has only one home...
+
+<strong>You.</strong>
+
+I promise to keep choosing you,
+loving you,
+respecting you,
+and making you smile every single day.
+
+Forever yours,
+
+❤️ Alif
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>We've Been Together</h2>
+
+<div id="counter"></div>
+
+</div>
+
+<button onclick="showLetter()">Open My Heart ❤️</button>
+
+<div id="letter" class="card hidden">
+
+<h2>My Love Letter</h2>
+
+<p style="line-height:2;">
+My Dearest Adeeba,
+
+You are my peace.
+You are my happiness.
+You are the dream I never want to wake up from.
+
+Thank you for loving me,
+believing in me,
+and standing beside me even when we are far apart.
+
+One day this distance will disappear,
+and every dream we've talked about
+will become our reality.
+
+Until then,
+remember this...
+
+You are loved more than words can ever describe.
+
+❤️ Forever & Always ❤️
+
+— Your Husband,
+Alif
+</p>
+
+</div>
+
+<footer>
+Made with endless love ❤️
+</footer>
+
+</div>
+
+<script>
+function showLetter(){
+document.getElementById("letter").classList.remove("hidden");
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+}
+
+const start=new Date("2025-01-01T00:00:00");
+
+function updateCounter(){
+
+const now=new Date();
+
+let diff=now-start;
+
+const days=Math.floor(diff/(1000*60*60*24));
+
+diff%=1000*60*60*24;
+
+const hours=Math.floor(diff/(1000*60*60));
+
+diff%=1000*60*60;
+
+const mins=Math.floor(diff/(1000*60));
+
+document.getElementById("counter").innerHTML=
+days+" Days ❤️ "+hours+" Hours ❤️ "+mins+" Minutes";
+}
+
+setInterval(updateCounter,1000);
+updateCounter();
+
+const canvas=document.getElementById("hearts");
+const ctx=canvas.getContext("2d");
+
+function resize(){
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+}
+resize();
+window.onresize=resize;
+
+const hearts=[];
+
+for(let i=0;i<35;i++){
+hearts.push({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+size:10+Math.random()*20,
+speed:1+Math.random()*2
+});
+}
+
+function drawHeart(x,y,s){
+ctx.save();
+ctx.translate(x,y);
+ctx.scale(s/20,s/20);
+
+ctx.beginPath();
+ctx.moveTo(0,0);
+ctx.bezierCurveTo(0,-3,-5,-15,-15,-15);
+ctx.bezierCurveTo(-35,-15,-35,10,-35,10);
+ctx.bezierCurveTo(-35,25,-20,40,0,55);
+ctx.bezierCurveTo(20,40,35,25,35,10);
+ctx.bezierCurveTo(35,10,35,-15,15,-15);
+ctx.bezierCurveTo(5,-15,0,-3,0,0);
+
+ctx.fillStyle="rgba(255,255,255,.7)";
+ctx.fill();
+ctx.restore();
+}
+
+function animate(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+hearts.forEach(h=>{
+
+drawHeart(h.x,h.y,h.size);
+
+h.y-=h.speed;
+
+if(h.y<-60){
+h.y=canvas.height+20;
+h.x=Math.random()*canvas.width;
+}
+
+});
+
+requestAnimationFrame(animate);
+
+}
+
+animate();
+</script>
+
+</body>
+</html>
